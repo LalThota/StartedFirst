@@ -1,0 +1,56 @@
+h1{
+    color: rgb(35, 34, 33);
+    background-color: rgb(202, 203, 203);
+    font-style: inherit;
+    font-size:29px;
+    text-transform: uppercase
+}
+ul{
+    list-style-type: none;
+    font-style: oblique;
+    text-transform: capitalize;
+    text-underline-position: below;
+
+}
+li a {
+padding: 14px 16px;
+color: rgb(239, 40, 40);
+display:block;
+float:right;
+text-decoration: underline;
+}
+nav{
+    list-style-type:none ;
+    margin: 10;
+    padding: 1o;
+    border-bottom: 1px;
+}
+#h{
+    padding:5px;
+    border:1px;
+    margin: 1px;
+}
+.image{
+    padding: 9px;
+    border:1px solid;
+    margin: 1px solid;
+
+}
+#identity{
+    overflow: auto;
+    float: inherit;
+    text-transform: initial;
+}
+.thumbnail{
+    padding:10px;
+    border: 1px solid;
+    border-radius: 5px ;
+    margin:8px;
+    margin-block: 2px;
+    text-align: center;
+    text-decoration: solid;
+    color: chocolate;
+    text-transform: capitalize;
+    display:inline-block;
+    height:auto;
+}
