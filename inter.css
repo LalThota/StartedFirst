@@ -1,0 +1,11 @@
+h1{
+    text-transform: uppercase;
+    font-style: unset;
+    text-decoration: dashed;
+    text-align: center;
+    color:crimson;
+}
+p{
+    text-transform: initial;
+    font-style: inherit;
+}
